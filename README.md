@@ -127,3 +127,7 @@ Untuk melatih ulang atau membandingkan arsitektur model menggunakan `dataset_gab
 ```bash
 python training_data_sampah.py
 ```
+
+### 4. Video Pengujian
+
+URL = https://youtu.be/L_xnpHOcRQA?si=yAAxvXHGPG3HLVdo
