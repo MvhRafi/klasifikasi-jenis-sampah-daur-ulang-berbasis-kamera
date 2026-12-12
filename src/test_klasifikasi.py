@@ -10,8 +10,8 @@ import onnxruntime as ort
 # ==========================================================
 # KONFIGURASI APLIKASI REAL-TIME
 # ==========================================================
-ONNX_PATH = Path(r"D:\Tugas Kuliah Semester 5\Computer Vision\Teori Computer Vision\UAS\Code\best_model(2).onnx")
-META_PATH = Path(r"D:\Tugas Kuliah Semester 5\Computer Vision\Teori Computer Vision\UAS\Code\model_metadata(2).json")
+ONNX_PATH = Path(r"best_model(2).onnx")
+META_PATH = Path(r"model_metadata(2).json")
 
 CAMERA_INDEX = 1                 # 0 = webcam bawaan, 1 = webcam eksternal
 ROI_SIZE = 300                   # Ukuran kotak zona deteksi (piksel)
